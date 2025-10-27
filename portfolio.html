@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    .home, .section {
+      flex: 1;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+      text-align: center;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    /* Show home by default */
+    body:not(:target) #home,
+    #home:target {
+      display: flex;
+    }
+
+    /* Show section when clicked */
+    .section:target {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #0077b6;
+      margin-bottom: 1rem;
+    }
+
+    .details h2 {
+      font-size: 1.8rem;
+      color: #023e8a;
+    }
+
+    .details p {
+      margin: 0.3rem 0;
+      font-size: 1rem;
+    }
+
+    .options {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card, .back-btn {
+      background: #0077b6;
+      color: white;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card:hover, .back-btn:hover {
+      background: #023e8a;
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #023e8a;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    /* Section content */
+    .section h2 {
+      color: #0077b6;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .section p {
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 1.2rem;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+  </header>
+
+  <!-- HOME PAGE -->
+  <section id="home" class="home">
+    <div class="profile">
+      <img src="C:\Users\tsiva\Downloads\WhatsApp Image 2025-10-25 at 13.43.46.jpeg" alt="My Photo" class="profile-img" />
+      <div class="details">
+        <h2>Siva Kumar</h2>
+        <p><strong>Web Developer | Designer | Learner</strong></p>
+        <p>Email: t.sivakumar20022012@gmail.com</p>
+        <p>Location: Eluru, Andhra Pradesh</p>
+      </div>
+    </div>
+
+    <div class="options">
+      <a href="#personal" class="card">Personal Details</a>
+      <a href="#skills" class="card">Skills</a>
+      <a href="#internships" class="card">Internships</a>
+      <a href="#projects" class="card">Projects</a>
+    </div>
+  </section>
+
+  <!-- PERSONAL DETAILS -->
+  <section id="personal" class="section">
+    <h2>Personal Details</h2>
+    <p><strong>Name:</strong> Siva Kumar</p>
+    <p><strong>Date of Birth:</strong> 22 February 2002</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Email:</strong> t.sivakumar20022012@gmail.com</p>
+    <p><strong>Address:</strong> Eluru, Andhra Pradesh, India</p>
+    <p><strong>Languages:</strong> English, Telugu, Hindi</p>
+    <a href="#home" class="back-btn">← Back to Home</a>
+  </section>
+
+  <!-- SKILLS PAGE -->
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <p><strong>Technical Skills:</strong> HTML, CSS, JavaScript, Bootstrap, Responsive Design.</p>
+    <p><strong>Tools:</strong> VS Code, GitHub, Figma.</p>
+    <p><strong>Soft Skills:</strong> Problem Solving, Creativity, Teamwork, and Time Management.</p>
+    <a href="#home" class="back-btn">← Back to Home</a>
+  </section>
+
+  <!-- INTERNSHIPS PAGE -->
+  <section id="internships" class="section">
+    <h2>Internships</h2>
+    <p><strong>Web Development Intern – ABC Technologies</strong><br>
+    Learned to design and deploy responsive web applications, optimize performance, and collaborate in a team environment.</p>
+
+    <p><strong>UI/UX Intern – XYZ Design Studio</strong><br>
+    Worked on improving user experience and creating user-friendly interface mockups using Figma and Adobe XD.</p>
+    <a href="#home" class="back-btn">← Back to Home</a>
+  </section>
+
+  <!-- PROJECTS PAGE -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <p><strong>1. Portfolio Website</strong> – A responsive website built using HTML, CSS, and JavaScript to showcase my personal profile.</p>
+    <p><strong>2. Weather App</strong> – A simple app fetching live weather updates from an API using JavaScript.</p>
+    <p><strong>3. To-Do List App</strong> – A productivity web app using HTML, CSS, and localStorage.</p>
+    <a href="#home" class="back-btn">← Back to Home</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Siva Kumar | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
